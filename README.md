@@ -1,8 +1,6 @@
--  I’m Muhammed Cengiz
--  As of now I'm a second-year CS student at Bilkent University
--  Interested in software
--  Interested in Game Development
--  Contact info: muhammedcengiz@proton.me
+-  My name is Muhammed Cengiz
+-  As of now I'm a second-year Computer Science student at Bilkent University
+-  Contact: muhammedcengiz@proton.me
 
 
 <!---
